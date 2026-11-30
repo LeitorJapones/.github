@@ -1,6 +1,3 @@
-# Leitor Japonês — 日本語リーダー
-
-
 <h1 align="center">Leitor Japonês</h1>
 <h2 align="center">日本語リーダー</h2>
 
